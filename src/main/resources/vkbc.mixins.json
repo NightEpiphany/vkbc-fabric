@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.moigferdsrte.vkbc.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"BarCabinetBlockMixin",
+		"BarrelBlockEntityMixin",
+		"DrinkBlockItemAccessor",
+		"GrapevinePotBlockMixin",
+		"PressingTubBlockEntityMixin"
+	],
+	"client": [
+		"BarCabinetBlockEntityRenderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

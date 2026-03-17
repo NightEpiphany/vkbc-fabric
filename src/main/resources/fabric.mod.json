@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "vkbc",
+	"version": "${version}",
+	"name": "vkbc-fabric",
+	"description": "Vinery KaleidoscopeTavern Bottle Compat",
+	"authors": [
+		"Fvue233", "NightEpiphany"
+	],
+	"license": "ARR",
+	"icon": "assets/vkbc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.moigferdsrte.vkbc.VkbcFabric"
+		],
+		"client": [
+		"com.moigferdsrte.vkbc.VkbcFabricClient"
+		]
+	},
+	"mixins": [
+		"vkbc.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"kaleidoscope_tavern": "*",
+		"vinery": "*"
+	}
+}

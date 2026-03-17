@@ -1,0 +1,18 @@
+package com.moigferdsrte.vkbc;
+
+import com.moigferdsrte.vkbc.init.VkbcFluids;
+import com.moigferdsrte.vkbc.init.VkbcItems;
+import net.fabricmc.api.ModInitializer;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class VkbcFabric implements ModInitializer {
+	public static final String MOD_ID = "vkbc";
+	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+	@Override
+	public void onInitialize() {
+		VkbcFluids.register();
+		VkbcItems.register();
+	}
+}
