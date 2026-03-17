@@ -14,16 +14,17 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.material.Fluid;
+import org.jetbrains.annotations.NotNull;
 
 import java.util.function.Supplier;
 
 public class JuiceBucketItem extends BucketItem {
     public JuiceBucketItem(Supplier<? extends Fluid> fluidSupplier) {
-        super(fluidSupplier.get(), new Properties().stacksTo(1).craftRemainder(Items.BUCKET));
+        super(fluidSupplier.get(), new Properties().stacksTo(16).craftRemainder(Items.BUCKET));
     }
 
     @Override
-    public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
+    public @NotNull ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
         if (!level.isClientSide) {
             entity.removeAllEffects();
         }
@@ -52,12 +53,12 @@ public class JuiceBucketItem extends BucketItem {
     }
 
     @Override
-    public UseAnim getUseAnimation(ItemStack stack) {
+    public @NotNull UseAnim getUseAnimation(ItemStack stack) {
         return UseAnim.DRINK;
     }
 
     @Override
-    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+    public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         return ItemUtils.startUsingInstantly(level, player, hand);
     }
 }

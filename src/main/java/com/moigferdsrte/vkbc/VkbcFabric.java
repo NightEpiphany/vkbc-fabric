@@ -12,6 +12,7 @@ public class VkbcFabric implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		LOGGER.info("Initializing Vkbc Fabric");
 		VkbcFluids.register();
 		VkbcItems.register();
 	}

@@ -6,32 +6,35 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.material.Fluid;
-import net.minecraft.world.level.material.Fluids;
 
 public final class VkbcFluids {
-    public static Fluid RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid SAVANNA_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_SAVANNA_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid SAVANNA_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_SAVANNA_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid TAIGA_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_TAIGA_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid TAIGA_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_TAIGA_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid JUNGLE_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_JUNGLE_RED_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid JUNGLE_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_JUNGLE_WHITE_GRAPE_JUICE = Fluids.EMPTY;
-    public static Fluid APPLE_JUICE = Fluids.EMPTY;
-    public static Fluid FLOWING_APPLE_JUICE = Fluids.EMPTY;
+    public static Fluid RED_GRAPE_JUICE ;
+    public static Fluid FLOWING_RED_GRAPE_JUICE;
+    public static Fluid WHITE_GRAPE_JUICE;
+    public static Fluid FLOWING_WHITE_GRAPE_JUICE;
+    public static Fluid SAVANNA_RED_GRAPE_JUICE;
+    public static Fluid FLOWING_SAVANNA_RED_GRAPE_JUICE;
+    public static Fluid SAVANNA_WHITE_GRAPE_JUICE;
+    public static Fluid FLOWING_SAVANNA_WHITE_GRAPE_JUICE;
+    public static Fluid TAIGA_RED_GRAPE_JUICE;
+    public static Fluid FLOWING_TAIGA_RED_GRAPE_JUICE;
+    public static Fluid TAIGA_WHITE_GRAPE_JUICE;
+    public static Fluid FLOWING_TAIGA_WHITE_GRAPE_JUICE;
+    public static Fluid JUNGLE_RED_GRAPE_JUICE;
+    public static Fluid FLOWING_JUNGLE_RED_GRAPE_JUICE;
+    public static Fluid JUNGLE_WHITE_GRAPE_JUICE;
+    public static Fluid FLOWING_JUNGLE_WHITE_GRAPE_JUICE;
+    public static Fluid APPLE_JUICE;
+    public static Fluid FLOWING_APPLE_JUICE;
 
     private VkbcFluids() {
     }
 
     public static void register() {
+
+    }
+
+    static  {
         RED_GRAPE_JUICE = register("red_grape_juice", new VkbcFlowingFluid.Source(() -> RED_GRAPE_JUICE, () -> FLOWING_RED_GRAPE_JUICE, () -> VkbcItems.RED_GRAPE_JUICE_BUCKET));
         FLOWING_RED_GRAPE_JUICE = register("flowing_red_grape_juice", new VkbcFlowingFluid.Flowing(() -> RED_GRAPE_JUICE, () -> FLOWING_RED_GRAPE_JUICE, () -> VkbcItems.RED_GRAPE_JUICE_BUCKET));
         WHITE_GRAPE_JUICE = register("white_grape_juice", new VkbcFlowingFluid.Source(() -> WHITE_GRAPE_JUICE, () -> FLOWING_WHITE_GRAPE_JUICE, () -> VkbcItems.WHITE_GRAPE_JUICE_BUCKET));
