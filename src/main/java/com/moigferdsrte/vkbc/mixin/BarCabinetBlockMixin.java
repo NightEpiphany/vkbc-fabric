@@ -16,6 +16,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import java.lang.reflect.Field;
+
 @Mixin(value = BarCabinetBlock.class, remap = false)
 public abstract class BarCabinetBlockMixin {
     @Unique
@@ -43,7 +45,7 @@ public abstract class BarCabinetBlockMixin {
                 size = ((DrinkBlockItemAccessor) drinkItem).vkbc$getBottleSize();
             } else {
                 try {
-                    java.lang.reflect.Field field = stack.getItem().getClass().getDeclaredField("bottleSize");
+                    Field field = stack.getItem().getClass().getDeclaredField("bottleSize");
                     field.setAccessible(true);
                     size = (DrinkBlockItem.BottleSize) field.get(stack.getItem());
                 } catch (ReflectiveOperationException ignored) {

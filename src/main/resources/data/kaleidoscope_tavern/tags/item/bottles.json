@@ -1,6 +1,17 @@
 {
   "replace": false,
   "values": [
+    "vkbc:absolut_vodka",
+    "vkbc:bacardi_carta_blanca",
+    "vkbc:bombay_sapphire_gin",
+    "vkbc:jack_daniel",
+    "vkbc:johnnie_walker",
+    "vkbc:lafite_1982",
+    "vkbc:maotai",
+    "vkbc:pina_colada",
+    "vkbc:skyy_vodka",
+    "vkbc:smirnoff_red_vodka",
+    "vkbc:spiryt_vodka",
     "vinery:apple_cider",
     "vinery:apple_wine",
     "vinery:mead",

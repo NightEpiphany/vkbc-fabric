@@ -60,7 +60,7 @@ public abstract class BarrelBlockEntityMixin {
             }
 
             ItemStack recipeResult = barrelRecipe.result();
-            if (!(recipeResult.getItem() instanceof DrinkBlockItem) || recipeResult.getItem() instanceof BottleBlockItem) {
+            if (!(recipeResult.getItem() instanceof DrinkBlockItem)) {
                 return;
             }
 

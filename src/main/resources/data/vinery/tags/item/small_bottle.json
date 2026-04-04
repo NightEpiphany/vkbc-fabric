@@ -20,6 +20,17 @@
     "vinery:cherry_wine",
     "vinery:bolvar_wine",
     "vinery:stal_wine",
-    "vinery:bottle_mojang_noir"
+    "vinery:bottle_mojang_noir",
+    "vkbc:absolut_vodka",
+    "vkbc:bacardi_carta_blanca",
+    "vkbc:bombay_sapphire_gin",
+    "vkbc:johnnie_walker",
+    "vkbc:lafite_1982",
+    "vkbc:pina_colada",
+    "vkbc:skyy_vodka",
+    "vkbc:smirnoff_red_vodka",
+    "vkbc:spiryt_vodka",
+    "vkbc:jack_daniel",
+    "vkbc:maotai"
   ]
 }

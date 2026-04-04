@@ -2,9 +2,11 @@ package com.moigferdsrte.vkbc.init;
 
 import com.moigferdsrte.vkbc.VkbcFabric;
 import com.moigferdsrte.vkbc.item.JuiceBucketItem;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.material.Fluid;
 
@@ -20,6 +22,8 @@ public final class VkbcItems {
     public static Item JUNGLE_RED_GRAPE_JUICE_BUCKET;
     public static Item JUNGLE_WHITE_GRAPE_JUICE_BUCKET;
     public static Item APPLE_JUICE_BUCKET;
+    public static Item SUGAR_CANE_JUICE_BUCKET;
+    public static Item CORN_JUICE_BUCKET;
 
     private VkbcItems() {
     }
@@ -34,10 +38,14 @@ public final class VkbcItems {
         JUNGLE_RED_GRAPE_JUICE_BUCKET = register("jungle_red_grape_juice_bucket", () -> VkbcFluids.JUNGLE_RED_GRAPE_JUICE);
         JUNGLE_WHITE_GRAPE_JUICE_BUCKET = register("jungle_white_grape_juice_bucket", () -> VkbcFluids.JUNGLE_WHITE_GRAPE_JUICE);
         APPLE_JUICE_BUCKET = register("apple_juice_bucket", () -> VkbcFluids.APPLE_JUICE);
+        SUGAR_CANE_JUICE_BUCKET = register("sugar_cane_bucket", () -> VkbcFluids.SUGAR_CANE_JUICE);
+        CORN_JUICE_BUCKET = register("corn_bucket", () -> VkbcFluids.CORN_JUICE);
     }
 
     private static Item register(String id, Supplier<Fluid> fluid) {
-        return Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, id), new JuiceBucketItem(fluid));
+        var register = Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, id), new JuiceBucketItem(fluid));
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(entries -> entries.accept(register));
+        return register;
     }
 
     private static Fluid kaleidoscopeGrapeJuice() {

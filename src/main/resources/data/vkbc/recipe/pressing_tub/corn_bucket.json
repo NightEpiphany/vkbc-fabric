@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_tavern:pressing_tub",
+  "fluid": "vkbc:corn_juice",
+  "fluid_amount": 125,
+  "ingredient":
+  {
+    "tag": "c:crops/corn"
+  }
+}

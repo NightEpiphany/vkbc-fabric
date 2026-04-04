@@ -85,7 +85,7 @@ public abstract class GrapevinePotBlockMixin {
         }
 
         if (stack.is(ObjectRegistry.WINE_BOTTLE.get().asItem()) && stage == 6 && storage >= 2 && storage % 2 == 0) {
-            ItemStack output = ((GrapeType) state.getValue(GRAPEVINE_TYPE)).getBottle().getDefaultInstance();
+            ItemStack output = state.getValue(GRAPEVINE_TYPE).getBottle().getDefaultInstance();
             int newStorage = storage - 2;
             BlockState updated = world.getBlockState(pos).setValue(STORAGE, newStorage);
             if (newStorage == 0) {

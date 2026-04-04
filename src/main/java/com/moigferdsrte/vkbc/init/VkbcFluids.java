@@ -26,6 +26,10 @@ public final class VkbcFluids {
     public static Fluid FLOWING_JUNGLE_WHITE_GRAPE_JUICE;
     public static Fluid APPLE_JUICE;
     public static Fluid FLOWING_APPLE_JUICE;
+    public static Fluid SUGAR_CANE_JUICE;
+    public static Fluid FLOWING_SUGAR_CANE_JUICE;
+    public static Fluid CORN_JUICE;
+    public static Fluid FLOWING_CORN_JUICE;
 
     private VkbcFluids() {
     }
@@ -53,6 +57,10 @@ public final class VkbcFluids {
         FLOWING_JUNGLE_WHITE_GRAPE_JUICE = register("flowing_jungle_white_grape_juice", new VkbcFlowingFluid.Flowing(() -> JUNGLE_WHITE_GRAPE_JUICE, () -> FLOWING_JUNGLE_WHITE_GRAPE_JUICE, () -> VkbcItems.JUNGLE_WHITE_GRAPE_JUICE_BUCKET));
         APPLE_JUICE = register("apple_juice", new VkbcFlowingFluid.Source(() -> APPLE_JUICE, () -> FLOWING_APPLE_JUICE, () -> VkbcItems.APPLE_JUICE_BUCKET));
         FLOWING_APPLE_JUICE = register("flowing_apple_juice", new VkbcFlowingFluid.Flowing(() -> APPLE_JUICE, () -> FLOWING_APPLE_JUICE, () -> VkbcItems.APPLE_JUICE_BUCKET));
+        SUGAR_CANE_JUICE = register("sugar_cane_juice", new VkbcFlowingFluid.Source(() -> SUGAR_CANE_JUICE, () -> FLOWING_SUGAR_CANE_JUICE, () -> VkbcItems.SUGAR_CANE_JUICE_BUCKET));
+        FLOWING_SUGAR_CANE_JUICE = register("flowing_sugar_cane_juice", new VkbcFlowingFluid.Flowing(() -> SUGAR_CANE_JUICE, () -> FLOWING_SUGAR_CANE_JUICE, () -> VkbcItems.SUGAR_CANE_JUICE_BUCKET));
+        CORN_JUICE = register("corn_juice", new VkbcFlowingFluid.Source(() -> CORN_JUICE, () -> FLOWING_CORN_JUICE, () -> VkbcItems.CORN_JUICE_BUCKET));
+        FLOWING_CORN_JUICE = register("flowing_corn_juice", new VkbcFlowingFluid.Flowing(() -> CORN_JUICE, () -> FLOWING_CORN_JUICE, () -> VkbcItems.CORN_JUICE_BUCKET));
     }
 
     private static Fluid register(String id, Fluid fluid) {

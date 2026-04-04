@@ -8,6 +8,7 @@ import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.WaterFluid;
+import org.jetbrains.annotations.NotNull;
 
 import java.util.function.Supplier;
 
@@ -23,17 +24,17 @@ public abstract class VkbcFlowingFluid extends WaterFluid {
     }
 
     @Override
-    public Fluid getFlowing() {
+    public @NotNull Fluid getFlowing() {
         return this.flowing.get();
     }
 
     @Override
-    public Fluid getSource() {
+    public @NotNull Fluid getSource() {
         return this.still.get();
     }
 
     @Override
-    public Item getBucket() {
+    public @NotNull Item getBucket() {
         return this.bucket.get();
     }
 
