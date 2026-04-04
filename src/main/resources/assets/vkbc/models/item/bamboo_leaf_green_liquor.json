@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vkbc:item/bamboo_leaf_green_liquor"
+  }
+}

@@ -41,5 +41,15 @@
   "item.vkbc.lafite_1982": "拉菲1982",
   "item.vkbc.cola": "可乐",
   "item.vkbc.corn_bucket": "玉米浆桶",
-  "item.vkbc.sugar_cane_bucket": "甘蔗汁桶"
+  "item.vkbc.sugar_cane_bucket": "甘蔗汁桶",
+  "block.vkbc.strongbow": "诗庄堡",
+  "item.v.strongbow": "诗庄堡",
+  "block.vkbc.dassai": "獺祭",
+  "item.v.dassai": "獺祭",
+  "block.vkbc.kwas_chlebowy": "格瓦斯",
+  "item.vkbc.kwas_chlebowy": "格瓦斯",
+  "block.vkbc.ice_tea": "冰红茶",
+  "item.vkbc.ice_tea": "冰红茶",
+  "block.vkbc.bamboo_leaf_green_liquor": "竹叶青",
+  "item.vkbc.bamboo_leaf_green_liquor": "竹叶青"
 }

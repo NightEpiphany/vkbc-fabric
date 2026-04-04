@@ -1,0 +1,6 @@
+{
+  "values": [
+    {"id": "corndelight:corn", "required": false },
+    {"id": "hauntedharvest:corn", "required": false }
+  ]
+}

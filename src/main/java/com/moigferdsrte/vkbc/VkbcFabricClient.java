@@ -49,7 +49,12 @@ public class VkbcFabricClient implements ClientModInitializer {
                 SPIRYT_VODKA,
                 SKYY_VODKA,
                 JOHNNIE_WALKER,
-                LAFITE_1982
+                LAFITE_1982,
+                ICE_TEA,
+                STRONGBOW,
+                KWAS_CHLEBOWY,
+                DASSAI,
+                BAMBOO_LEAF_GREEN_LIQUOR
         );
     }
 

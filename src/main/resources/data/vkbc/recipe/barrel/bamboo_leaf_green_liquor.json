@@ -1,0 +1,19 @@
+{
+  "type": "kaleidoscope_tavern:barrel",
+  "carrier": {
+    "item": "kaleidoscope_tavern:empty_bottle"
+  },
+  "fluid": "vkbc:white_grape_juice",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:rice"
+    },
+    {
+      "item": "minecraft:bamboo"
+    }
+  ],
+  "result": {
+    "id": "vkbc:bamboo_leaf_green_liquor"
+  },
+  "unit_time": 2400
+}

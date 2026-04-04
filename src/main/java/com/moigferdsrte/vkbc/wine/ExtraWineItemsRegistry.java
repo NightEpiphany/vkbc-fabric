@@ -1,16 +1,13 @@
 package com.moigferdsrte.vkbc.wine;
 
-import com.github.ysbbbbbb.kaleidoscopetavern.init.ModCreativeTabs;
 import com.github.ysbbbbbb.kaleidoscopetavern.item.DrinkBlockItem;
 import com.moigferdsrte.vkbc.VkbcFabric;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.HoneyBottleItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
@@ -61,6 +58,26 @@ public class ExtraWineItemsRegistry {
     public static final Item LAFITE_1982 = register("lafite_1982",
             new DrinkBlockItem(ExtraWineBlocksRegistry.LAFITE_1982));
 
+    // 诗庄堡
+    public static final Item STRONGBOW = register("strongbow",
+            new DrinkBlockItem(ExtraWineBlocksRegistry.STRONGBOW));
+
+    // 獺祭
+    public static final Item DASSAI = register("dassai",
+            new DrinkBlockItem(ExtraWineBlocksRegistry.DASSAI));
+
+    // 格瓦斯
+    public static final Item KWAS_CHLEBOWY = register("kwas_chlebowy",
+            new DrinkBlockItem(ExtraWineBlocksRegistry.KWAS_CHLEBOWY));
+
+    // 竹叶青
+    public static final Item BAMBOO_LEAF_GREEN_LIQUOR = register("bamboo_leaf_green_liquor",
+            new DrinkBlockItem(ExtraWineBlocksRegistry.BAMBOO_LEAF_GREEN_LIQUOR));
+
+    // 冰红茶
+    public static final Item ICE_TEA = register("ice_tea",
+            new DrinkBlockItem(ExtraWineBlocksRegistry.ICE_TEA));
+
     // 可乐
     public static final Item COLA = register("cola",
             new HoneyBottleItem(
@@ -77,9 +94,7 @@ public class ExtraWineItemsRegistry {
     );
 
     public static Item register(String name, Item item) {
-        Item register = Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, name), item);
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(entries -> entries.accept(register));
-        return register;
+        return Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, name), item);
     }
 
     public static void init() {

@@ -41,5 +41,16 @@
   "block.vkbc.lafite_1982": "Lafite 1982",
   "item.vkbc.lafite_1982": "Lafite 1982",
   "item.vkbc.corn_bucket": "Corn Bucket",
-  "item.vkbc.sugar_cane_bucket": "Sugar Cane Bucket"
+  "item.vkbc.sugar_cane_bucket": "Sugar Cane Bucket",
+  "block.vkbc.strongbow": "Strongbow Cider",
+  "item.vkbc.strongbow": "Strongbow Cider",
+  "block.vkbc.dassai": "Dassai Sake",
+  "item.v.dassai": "Dassai Sake",
+  "block.vkbc.kwas_chlebowy": "Kvass",
+  "item.vkbc.kwas_chlebowy": "Kvass",
+  "block.vkbc.bamboo_leaf_green_liquor": "Zhuyeqing Liquor",
+  "item.vkbc.bamboo_leaf_green_liquor": "Zhuyeqing Liquor",
+  "block.vkbc.ice_tea": "Ice Tea",
+  "item.vkbc.ice_tea": "Ice Tea",
+  "item_group.wines.name": "World Famous Liquor"
 }

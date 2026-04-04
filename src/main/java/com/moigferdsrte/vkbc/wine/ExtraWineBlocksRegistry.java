@@ -162,6 +162,72 @@ public class ExtraWineBlocksRegistry {
                             ),
                             Block.box(2, 0, 2, 14, 16, 14)
                     ).build());
+    // 诗庄堡
+    public static final Block STRONGBOW = register("strongbow",
+            DrinkBlock.create()
+                    .maxCount(4)
+                    .shapes(
+                            Block.box(6, 0, 6, 10, 16, 10),
+                            Block.box(2, 0, 6, 14, 16, 10),
+                            Shapes.or(
+                                    Block.box(2, 0, 10, 14, 16, 14),
+                                    Block.box(6, 0, 2, 10, 16, 14)
+                            ),
+                            Block.box(2, 0, 2, 14, 16, 14)
+                    ).build());
+    // 獺祭
+    public static final Block DASSAI = register("dassai",
+            DrinkBlock.create()
+                    .maxCount(4)
+                    .shapes(
+                            Block.box(6, 0, 6, 10, 16, 10),
+                            Block.box(2, 0, 6, 14, 16, 10),
+                            Shapes.or(
+                                    Block.box(2, 0, 10, 14, 16, 14),
+                                    Block.box(6, 0, 2, 10, 16, 14)
+                            ),
+                            Block.box(2, 0, 2, 14, 16, 14)
+                    ).build());
+    // 格瓦斯
+    public static final Block KWAS_CHLEBOWY = register("kwas_chlebowy",
+            DrinkBlock.create()
+                    .maxCount(4)
+                    .shapes(
+                            Block.box(6, 0, 6, 10, 16, 10),
+                            Block.box(2, 0, 6, 14, 16, 10),
+                            Shapes.or(
+                                    Block.box(2, 0, 10, 14, 16, 14),
+                                    Block.box(6, 0, 2, 10, 16, 14)
+                            ),
+                            Block.box(2, 0, 2, 14, 16, 14)
+                    ).build());
+    // 竹叶青
+    public static final Block BAMBOO_LEAF_GREEN_LIQUOR = register("bamboo_leaf_green_liquor",
+            DrinkBlock.create()
+                    .maxCount(4)
+                    .shapes(
+                            Block.box(6, 0, 6, 10, 16, 10),
+                            Block.box(2, 0, 6, 14, 16, 10),
+                            Shapes.or(
+                                    Block.box(2, 0, 10, 14, 16, 14),
+                                    Block.box(6, 0, 2, 10, 16, 14)
+                            ),
+                            Block.box(2, 0, 2, 14, 16, 14)
+                    ).build());
+
+    // 冰红茶
+    public static final Block ICE_TEA = register("ice_tea",
+            DrinkBlock.create()
+                    .maxCount(4)
+                    .shapes(
+                            Block.box(6, 0, 6, 10, 16, 10),
+                            Block.box(2, 0, 6, 14, 16, 10),
+                            Shapes.or(
+                                    Block.box(2, 0, 10, 14, 16, 14),
+                                    Block.box(6, 0, 2, 10, 16, 14)
+                            ),
+                            Block.box(2, 0, 2, 14, 16, 14)
+                    ).build());
 
     public static Block register(String name, Block block) {
         return Registry.register(BuiltInRegistries.BLOCK, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, name), block);

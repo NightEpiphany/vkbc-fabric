@@ -2,11 +2,9 @@ package com.moigferdsrte.vkbc.init;
 
 import com.moigferdsrte.vkbc.VkbcFabric;
 import com.moigferdsrte.vkbc.item.JuiceBucketItem;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.material.Fluid;
 
@@ -43,9 +41,7 @@ public final class VkbcItems {
     }
 
     private static Item register(String id, Supplier<Fluid> fluid) {
-        var register = Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, id), new JuiceBucketItem(fluid));
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(entries -> entries.accept(register));
-        return register;
+        return Registry.register(BuiltInRegistries.ITEM, ResourceLocation.fromNamespaceAndPath(VkbcFabric.MOD_ID, id), new JuiceBucketItem(fluid));
     }
 
     private static Fluid kaleidoscopeGrapeJuice() {

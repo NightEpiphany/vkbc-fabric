@@ -1,0 +1,61 @@
+{
+  "item": "vkbc:strongbow",
+  "effects": [
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 60,
+        "amplifier": 0,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 80,
+        "amplifier": 0,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 100,
+        "amplifier": 1,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 120,
+        "amplifier": 1,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 140,
+        "amplifier": 1,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 160,
+        "amplifier": 2,
+        "probability": 1.0
+      }
+    ],
+    [
+      {
+        "effect": "kaleidoscope_cookery:vitality",
+        "duration": 180,
+        "amplifier": 2,
+        "probability": 1.0
+      }
+    ]
+  ]
+}
